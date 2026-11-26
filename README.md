@@ -1,81 +1,350 @@
-# Ryan Marc L. Salon
+<!--
+Ryan Marc L. Salon — GitHub Profile README
+-->
 
-**Web Developer · Internix IT Solutions**  
-4th-Year BS Information Technology Student — Camiguin Polytechnic State College  
-📍 Poblacion, Mahinog, Camiguin, Philippines · 🟢 **Open for OJT / Internship**
+<!-- Optional Banner -->
 
-I'm a web developer and 4th-year BSIT student building practical software for local government units (LGUs), campus healthcare, and MSMEs. I serve as a developer at **Internix IT Solutions** — Camiguin's first DICT-incubated tech startup — and recently completed and defended our IoT + web health monitoring kiosk capstone.
+<!--
+<p align="center">
+  <img src="./assets/banner.png" alt="Ryan Marc Salon Banner" width="100%" />
+</p>
+-->
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-c96f28?style=for-the-badge&logo=googlechrome&logoColor=white)](https://portfolioryanmarcsalon.netlify.app)
-[![Email](https://img.shields.io/badge/Email-181310?style=for-the-badge&logo=gmail&logoColor=e59a50)](mailto:ryanmarcsalon04@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-181310?style=for-the-badge&logo=facebook&logoColor=e59a50)](https://www.facebook.com/rynn.merxx.56884)
+<h1 align="center">Hi, I'm Ryan Marc 👋</h1>
 
----
-
-## Featured Projects
-
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| **Barangay Health Monitor & Smart Kiosk** *(Defended Capstone)* | Standalone IoT vital-signs & BMI kiosk paired with a dual-role web portal for residents and Barangay Health Workers (CPSC & RHU Mahinog). | `IoT Hardware` · `Web System` · `Vitals & BMI` |
-| **ClinicSync — Outpatient Clinic** | CPSC outpatient clinic management system with scheduled appointments, live walk-in triage queues, consultations, and e-prescriptions. | `Web System` · `Queue & Triage` · `EMR` |
-| **Payroll Management System** | Centralized municipal payroll platform for LGU-Mahinog featuring office-based filtering, instant payslips, and activity audit logging. | `CodeIgniter` · `PHP` · `MySQL` |
-| **Camiguin Tourism** | Interactive island tourism guide plotting Camiguin destinations with guided map navigation. | `Next.js` · `React` · `Leaflet` · `Tailwind CSS` |
-| **Pacudan's Bakeshop & Coffee** | Redesigned online bakery and coffee storefront in Mambajao with catalogue browsing and local delivery orders. | `E-Commerce` · `HTML` · `CSS` · `JavaScript` |
-| **Voting System** | Browser-based campus election platform for secure ballot casting and automated result tallying. | `PHP` · `MySQL` · `HTML` · `CSS` |
-
----
-
-## Competitions, Exhibitions & Recognition
-
-| Result | Event / Award | Details |
-| :--- | :--- | :--- |
-| **Awarded** | **Outstanding Youth Innovators Award** | Presented to **Internix** by DICT Camiguin Provincial Officer Engr. James Kevin M. Sagocsoc recognizing Camiguin's pioneering tech startup (June 2026). |
-| **1st / 9 Teams** | **Annual Reverse Pitching — Champion** | Team **CTRL+Ventures** · Winning pitch: *eGABAY: An Integrated Digital Health and Social Welfare System*. |
-| **3-Day Exhibitor** | **2026 RSTW (DOST Northern Mindanao)** | Exhibited as **Internix IT Solutions** in a shared booth with **DICT Camiguin** · Recipient of DOST Plaque of Appreciation. |
-| **Top 20 Finalist** | **Philippine Startup Challenge XI (R10)** | Regional Pitching Competition finalist representing CPSC (DICT & Startup PH). |
-| **6th / 12 Teams** | **Hack4Gov 5 — Cybersecurity CTF** | Captured **500 points** with Team **Phish & Chips** (DICT). |
-| **Certificate** | **Tech-Tuesdays — MSME Digitalization Pitch** | Pitched digital transformation solutions to local MSMEs (DICT Region 10 & DTI Philippines). |
-
----
-
-## Technical Stack
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-181310?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-181310?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-181310?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-![JavaScript](https://img.shields.io/badge/JavaScript-181310?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-181310?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-181310?style=flat-square&logo=css3&logoColor=1572B6)
-![Leaflet](https://img.shields.io/badge/Leaflet-181310?style=flat-square&logo=leaflet&logoColor=199900)
-
-**Backend & Systems**  
-![PHP](https://img.shields.io/badge/PHP-181310?style=flat-square&logo=php&logoColor=777BB4)
-![CodeIgniter](https://img.shields.io/badge/CodeIgniter-181310?style=flat-square&logo=codeigniter&logoColor=EF4223)
-![Node.js](https://img.shields.io/badge/Node.js-181310?style=flat-square&logo=nodedotjs&logoColor=339933)
-![MySQL](https://img.shields.io/badge/MySQL-181310?style=flat-square&logo=mysql&logoColor=4479A1)
-
-**Tools & AI Workflow**  
-![Git](https://img.shields.io/badge/Git-181310?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-181310?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-181310?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-![Antigravity](https://img.shields.io/badge/Antigravity-181310?style=flat-square&logoColor=e59a50)
-![XAMPP](https://img.shields.io/badge/XAMPP-181310?style=flat-square&logo=apache&logoColor=FB7A24)
-![Ollama](https://img.shields.io/badge/Ollama-181310?style=flat-square&logo=ollama&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-181310?style=flat-square&logo=googlegemini&logoColor=8E75B2)
-![Claude](https://img.shields.io/badge/Claude-181310?style=flat-square&logo=anthropic&logoColor=D97757)
-![OpenCode](https://img.shields.io/badge/OpenCode-181310?style=flat-square&logoColor=e59a50)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-181310?style=flat-square&logoColor=60A5FA)
-
----
-
-## GitHub Activity
+<h3 align="center">
+  Web Developer • BSIT Student • Internix IT Solutions
+</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=ryansalon&show_icons=true&hide_border=true&count_private=true&theme=transparent&title_color=e59a50&icon_color=e59a50&text_color=9ca3af" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ryansalon&layout=compact&hide_border=true&theme=transparent&title_color=e59a50&text_color=9ca3af" alt="Top Languages" height="165" />
+  I enjoy building practical web applications for local communities and small businesses — always willing to learn, collaborate, and improve along the way.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ryansalon&hide_border=true&background=00000000&ring=e59a50&fire=e59a50&currStreakLabel=e59a50&sideLabels=9ca3af&currStreakNum=e59a50&sideNums=9ca3af&dates=6b7280&v=2" alt="GitHub Streak" height="165" />
+  <a href="https://portfolioryanmarcsalon.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-C96F28?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://github.com/ryansalon">
+    <img src="https://img.shields.io/badge/GitHub-ryansalon-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/rynn.merxx.56884">
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="mailto:ryanmarcsalon04@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ryanmarcsalon04%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=ryansalon&style=for-the-badge&color=c96f28" alt="Profile Views" />
+</p>
+
+---
+
+<p align="center">
+  <a href="#-about-me">About</a> •
+  <a href="#-current-focus">Focus</a> •
+  <a href="#-technology-stack">Tech Stack</a> •
+  <a href="#-what-i-build">What I Build</a> •
+  <a href="#-community--collaboration">Community</a> •
+  <a href="#-github-analytics">Analytics</a> •
+  <a href="#-connect-with-me">Connect</a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+<table>
+<tr>
+<td width="62%">
+
+I'm **Ryan Marc L. Salon**, a web developer and 4th-year BS Information Technology student from Camiguin, Philippines.
+
+Since **2023**, I've been working on web development projects ranging from campus and community systems to local business websites. I'm always eager to learn new things, meet people, and grow my skills through hands-on work.
+
+I also build projects with **Internix IT Solutions**, a local startup incubated under DICT Camiguin focused on practical systems for LGUs and MSMEs, and I'm currently open for **OJT / internship** opportunities.
+
+</td>
+<td width="38%">
+
+```txt
+Profile Snapshot
+
+Name: Ryan Marc L. Salon
+Role: Web Developer
+Location: Camiguin, PH
+Team: Internix IT Solutions
+Status: Open for OJT
+Goal: Keep learning & building
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🎯 Current Focus
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&center=true&vCenter=true&width=850&color=E59A50&lines=Building+practical+web+applications+for+everyday+use.;Working+on+projects+for+local+communities+and+MSMEs.;Exploring+IoT+integrations+and+AI-assisted+workflows.;Always+open+to+learning%2C+collaborating%2C+and+improving." alt="Typing SVG" />
+</p>
+
+<table align="center">
+<tr>
+<td align="center" width="25%">
+  <h3>🌐 Web Development</h3>
+  <p>Responsive websites, dashboards, storefronts, and practical web applications.</p>
+</td>
+<td align="center" width="25%">
+  <h3>🏥 Local Systems</h3>
+  <p>Clinic workflows, municipal payroll tools, and community-focused portals.</p>
+</td>
+<td align="center" width="25%">
+  <h3>📟 IoT & Web</h3>
+  <p>Pairing sensor-based hardware kiosks with simple, readable web interfaces.</p>
+</td>
+<td align="center" width="25%">
+  <h3>🤝 Collaboration</h3>
+  <p>Working with teammates, joining local tech events, and learning from others.</p>
+</td>
+</tr>
+</table>
+
+---
+
+## 🏢 Internix IT Solutions
+
+<table>
+<tr>
+<td width="70%">
+
+I'm part of **Internix IT Solutions**, a tech startup in Camiguin incubated under DICT Camiguin.
+
+Together with the team, I help build straightforward web systems and digital tools aimed at supporting local government units (LGUs) and small businesses in our province.
+
+</td>
+<td width="30%" align="center">
+
+<a href="https://portfolioryanmarcsalon.netlify.app">
+  <img src="https://img.shields.io/badge/View-My%20Portfolio-C96F28?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🧰 Technology Stack
+
+### Languages & Core
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+### Frontend
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" />
+</p>
+
+### Backend & Server
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CodeIgniter%204-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=apache&logoColor=white" />
+</p>
+
+### Tools & AI Workflow
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Antigravity-181310?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCode-181310?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logoColor=white" />
+</p>
+
+---
+
+## 🛠️ What I Build
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌐 Web Applications
+
+Websites, e-commerce storefronts, and interactive guides such as **Camiguin Tourism**, **Pacudan's Bakeshop & Coffee**, and a **Voting System**.
+
+</td>
+<td width="50%">
+
+### 🏥 Community & LGU Systems
+
+Practical management systems built for real local workflows, including **ClinicSync** and a **Payroll Management System**.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 📟 IoT-Connected Web Portals
+
+Pairing hardware sensors with web dashboards, such as our BSIT capstone **Barangay Health Monitor & Smart Kiosk**.
+
+</td>
+<td width="50%">
+
+### 🤖 AI-Assisted Workflows
+
+Using local and cloud AI tools like Ollama, Gemini, and Claude to learn faster, explore ideas, and refine my development workflow.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 👥 Community & Collaboration
+
+<table>
+<tr>
+<td width="60%">
+
+Outside of school and personal projects, I enjoy joining local tech events, student pitching activities, and hackathons where I get to collaborate with teammates and learn from mentors.
+
+I'm always glad to connect with fellow students, developers, and teams working on useful projects.
+
+</td>
+<td width="40%">
+
+```txt
+Involvement
+
+Internix IT Solutions
+CPSC BSIT Student
+Local Tech & Startup Events
+Student Pitching & CTFs
+Open to OJT & Collaboration
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📚 Education
+
+<p align="center">
+  <strong>Camiguin Polytechnic State College</strong>
+</p>
+
+<p align="center">
+  4th-Year BS Information Technology student focused on web development, practical systems, and continuous learning.
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ryansalon&theme=tokyonight" width="97%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ryansalon&theme=tokyonight" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=ryansalon&theme=tokyonight&hide_border=true&v=2" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ryansalon&theme=tokyonight" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ryansalon&theme=tokyonight" width="48%" />
+</p>
+
+---
+
+## 🌐 Featured Links
+
+<table align="center">
+<tr>
+<td align="center" width="33%">
+  <h3>Personal Portfolio</h3>
+  <p>View my projects, screenshots, and background.</p>
+  <a href="https://portfolioryanmarcsalon.netlify.app">
+    <img src="https://img.shields.io/badge/Open-Portfolio-C96F28?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</td>
+<td align="center" width="33%">
+  <h3>GitHub</h3>
+  <p>Browse my repositories and ongoing work.</p>
+  <a href="https://github.com/ryansalon">
+    <img src="https://img.shields.io/badge/Open-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</td>
+<td align="center" width="33%">
+  <h3>Email</h3>
+  <p>Reach out for OJT, internships, or collaborations.</p>
+  <a href="mailto:ryanmarcsalon04@gmail.com">
+    <img src="https://img.shields.io/badge/Send-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</td>
+</tr>
+</table>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/ryansalon">
+    <img src="https://img.shields.io/badge/GitHub-ryansalon-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://portfolioryanmarcsalon.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-Ryan%20Marc-C96F28?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/rynn.merxx.56884">
+    <img src="https://img.shields.io/badge/Facebook-Ryan%20Marc-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="mailto:ryanmarcsalon04@gmail.com">
+    <img src="https://img.shields.io/badge/Email-ryanmarcsalon04%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## ✨ Goal
+
+<p align="center">
+  I believe good software should be simple, useful, and genuinely helpful to the people using it.
+</p>
+
+<p align="center">
+  My goal is to keep learning, collaborate with others, and build practical web projects that make everyday work a little easier.
+</p>
+
+---
+
+<p align="center">
+  <strong>Thanks for visiting my GitHub profile.</strong>
+</p>
+
+<p align="center">
+  Always learning. Always building. Open to collaborating. 👋
 </p>
