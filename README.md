@@ -21,7 +21,7 @@ Ryan Marc L. Salon — GitHub Profile README
 </p>
 
 <p align="center">
-  <a href="https://portfolioryanmarcsalon.netlify.app">
+  <a href="https://ryanmarcsalon-portfolio.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-C96F28?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://github.com/ryansalon">
@@ -127,7 +127,7 @@ Together with the team, I help build straightforward web systems and digital too
 </td>
 <td width="30%" align="center">
 
-<a href="https://portfolioryanmarcsalon.netlify.app">
+<a href="https://ryanmarcsalon-portfolio.netlify.app/">
   <img src="https://img.shields.io/badge/View-My%20Portfolio-C96F28?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
@@ -287,7 +287,7 @@ Open to OJT & Collaboration
 <td align="center" width="33%">
   <h3>Personal Portfolio</h3>
   <p>View my projects, screenshots, and background.</p>
-  <a href="https://portfolioryanmarcsalon.netlify.app">
+  <a href="https://ryanmarcsalon-portfolio.netlify.app/">
     <img src="https://img.shields.io/badge/Open-Portfolio-C96F28?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
 </td>
@@ -316,7 +316,7 @@ Open to OJT & Collaboration
   <a href="https://github.com/ryansalon">
     <img src="https://img.shields.io/badge/GitHub-ryansalon-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://portfolioryanmarcsalon.netlify.app">
+  <a href="https://ryanmarcsalon-portfolio.netlify.app/">
     <img src="https://img.shields.io/badge/Portfolio-Ryan%20Marc-C96F28?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="https://www.facebook.com/rynn.merxx.56884">
